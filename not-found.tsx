@@ -1,0 +1,1 @@
+import Link from "next/link";export default function NotFound(){return <div className="page empty"><h1>Siden blev ikke fundet</h1><p>Den medicin eller side, du leder efter, findes ikke.</p><Link className="button" href="/">Til forsiden</Link></div>}
