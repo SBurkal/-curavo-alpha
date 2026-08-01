@@ -1,0 +1,8 @@
+stream,customer,low_price_dkk,base_price_dkk,high_price_dkk,billing_period,variable_driver,commercial_status,validation_metric,decision_gate
+Partner SaaS,"Pharmacy; telemedicine; insurer",7500,12500,25000,month,"Markets and feature package",Hypothesis,"Paid conversion and product usage","2 paid customers"
+Integration and onboarding,Enterprise partner,40000,100000,150000,one_time,"Data sources and complexity",Hypothesis,"Delivery hours and acceptance","Gross margin >=65%"
+Enterprise API,"Health IT; insurer; platform",15000,35000,75000,month,"API calls or active members",Hypothesis,"Usage and SLA attainment","Stable API for 90 days"
+Qualified referral,Legal e-pharmacy/channel,20,50,100,event,"Qualified transparent handoff",Conditional,"Incremental conversion","Market-specific legal approval"
+White label,"Insurer; pharmacy group",250000,400000,750000,year,"Brands; markets and SLA",Hypothesis,"Contracted ARR and delivery effort","Replicable core platform"
+Benchmark insights,"Manufacturer; distributor",100000,200000,400000,year,"Aggregated reports or API",Deferred,"Data coverage and buyer interest","Privacy and anonymization approval"
+Consumer premium,Consumer,39,59,79,month,"Subscription",Deferred,"Trial-to-paid conversion","Validated willingness to pay"
